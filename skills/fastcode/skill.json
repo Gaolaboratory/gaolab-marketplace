@@ -1,0 +1,27 @@
+{
+  "name": "fastcode",
+  "version": "1.0.0",
+  "description": "Token-efficient repository-level code understanding powered by FastCode from HKUDS",
+  "author": "Gaolaboratory",
+  "tags": ["code-analysis", "repository", "codebase", "understanding", "debugging", "impact-analysis"],
+  "minClaudeVersion": "1.0.0",
+  "repository": "https://github.com/Gaolaboratory/gaolab-marketplace",
+  "license": "MIT",
+  "dependencies": {
+    "fastcode": "/project/FastCode"
+  },
+  "environmentVariables": [
+    "OPENAI_API_KEY",
+    "MODEL",
+    "BASE_URL"
+  ],
+  "triggers": [
+    "analyze code repository",
+    "understand codebase",
+    "cross-repo analysis",
+    "how does X work",
+    "where is Y implemented",
+    "impact analysis",
+    "debug unfamiliar code"
+  ]
+}
